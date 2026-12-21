@@ -1,0 +1,6 @@
+#+SETUPFILE: ../../setup.org
+#+TITLE: てすと
+
+[[file:../../index.org][Home]] / [[file:../small_talk.org][Small Talk]] /
+
+これが見えているということは、~Mx + my/blog-new-post~ が機能したということでしょう
