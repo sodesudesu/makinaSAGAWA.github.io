@@ -1,0 +1,21 @@
+#+HTML_HEAD: <meta name="viewport" content="width=device-width, initial-scale=1">
+#+HTML_HEAD: <style>body { margin: 40px auto; padding: 0 24px; }</style>
+#+OPTIONS: toc:nil num:nil author:nil creator:nil date:nil html-postamble:nil
+#+TITLE: Small Talk
+
+[[file:../index.org][Home]] /
+
+ブログというかなんというか。
+身の回りのものを観察していて気づいたことを書くところ。
+
+結局 note に長めの文章は書くから、この場所の意義を見いだせなくなっている。あ、あああ、あ・・・。
+ひとまずは違法か違法じゃないか微妙なこととか@@html:<ruby>糞<rt>くそ</rt></ruby>@@みたいなゴミメモをここで。
+
+[2026-09-10 Thu 16:25]
+[[file:2026/2_qualimap.org][Qualimap 初体験エピソード]]
+
+[2026-09-10 Thu 11:53]
+[[file:2026/1_ssh.org][SSH のメモ]]
+
+[2026-09-09 Wed 23:03]
+[[file:2026/0_gomi.org][ゴミたち]]

@@ -1,0 +1,105 @@
+#+HTML_HEAD: <meta name="viewport" content="width=device-width, initial-scale=1">
+#+HTML_HEAD: <style>body { margin: 40px auto; padding: 0 24px; }</style>
+#+OPTIONS: toc:nil num:nil author:nil creator:nil date:nil html-postamble:nil
+#+TITLE: ゴミたち
+
+[[file:../../index.org][Home]] / [[file:../small_talk.org][Small Talk]] /
+
+* 2026-2
+
+[2026-02-06 Fri 11:35]
+lib
+- 太陽の塔 913/Mo/文庫
+- 地球星人 913/Mu59/文庫
+
+* 2026-01
+
+[2026-01-29 Thu 11:06]
+minar change
+leaning plan
+- February: classical mechanics and electromagnetics
+- March: analytical mechanics
+- April: thermodynamics
+- May: quantum mechanics
+- Jun: statictical mechanics
+
+[2026-01-28 Wed 17:06]
+leaning plan
+- February: classical mechanics (include analytical mechanics)
+- March: electromagnetics
+- April: thermodynamics
+- May: quantum mechanics
+- Jun: statictical mechanics
+
+[2026-01-28 Wed 15:45]
+meeting
+
+[2026-01-23 Fri 13:14]
+payment done!
+lala
+
+[2026-01-19 Mon 17:14]
+- gel boiling, seeding now
+- segmentation lalter
+- device ke42 pass
+- pdms done
+
+[2026-01-19 Mon 12:00]
+To do list today at lab:
+- gel boiling, seeding
+- segmentation
+- device ke42
+- pdms 
+
+[2026-01-16 Fri 14:13]
+joining genome biophysics seminar taken place on March 13th, 2026
+
+[2026-01-15 Thu 23:03]
+fotocon submitted
+
+[2026-01-15 Thu 14:37]
+
+grotesque talk made me bad
+
+[2026-01-14 Wed 14:23]
+``C-u C-x C-l !'' introduces LaTeX preview
+
+[2026-01-14 Wed 13:55]
+To improve your photo skill, bring and use Z6III alone!!!
+
+[2026-01-14 Wed 12:06]
+Does geographic information remain in word vector?
+
+[2026-01-13 Tue 13:47]
+Test: $m\ddot{x} = F_g$
+
+[2026-01-12 Mon 17:24]
+My happy happy hacking life!
+
+[2026-01-12 Mon 16:29]
+to do:
+assignment of Cognitive Science of Language, 3D plot by Python 
+
+[2026-01-12 Mon 13:54]
+Placed an order for a camera strap from ROBERU
+
+[2026-01-12 Mon 12:24]
+Tokyo daibutsu-dori street???
+
+[2026-01-11 Sun 14:02]
+Books to browse in junkudo today:
+- デジタルでフィルムを再現したい Light room Classic対応 玄光社MOOK
+- 作品づくりが上達するRAW現像読本 〜Lightroom CC/6で写真編集力アップ! 玄光社MOOK
+- GENIC｜写真家が選んだ、最高の旅先 vol.77 2026年1月号
+
+[2026-01-10 Sat 21:52]
+Registration to CP+ Complete!
+
+[2026-01-09 Fri 23:20]
+It's time to start reading SICP!
+
+[2026-01-09 Fri 23:04]
+To display timestamp [YYYY-MM-DD Day HH:MM], type ``C-u C-c !''
+
+[2026-01-08 Thu 18:04]
+I'm confused by my selfish parents and the most selfish person (it's me)

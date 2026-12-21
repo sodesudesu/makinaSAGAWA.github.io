@@ -1,10 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<!-- 2026-09-10 Thu 22:37 -->
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Qualimap 初体験エピソード</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,9 +17,9 @@
 <p>
 WSL2 でQualimap を動かす。
 </p>
-<div id="outline-container-orgb1936b7" class="outline-2">
-<h2 id="orgb1936b7">Qualimap と依存環境を準備</h2>
-<div class="outline-text-2" id="text-orgb1936b7">
+<div id="outline-container-org02992f3" class="outline-2">
+<h2 id="org02992f3">Qualimap と依存環境を準備</h2>
+<div class="outline-text-2" id="text-org02992f3">
 <p>
 <a href="http://qualimap.conesalab.org">公式サイト</a> の Download から qualimap<sub>v2.3.zip</sub> をダウンロードした。
 </p>
@@ -47,24 +44,24 @@ R enviroment version 3.1 or above.
 らしいので、
 </p>
 <div class="org-src-container">
-<pre class="src src-zsh">sudo apt install openjdk-17-jre 
+<pre class="src src-zsh"><code>sudo apt install openjdk-17-jre 
 sudo apt install r-base-core libxml2-dev libcurl4-openssl-dev
-</pre>
+</code></pre>
 </div>
 <p>
 やった。
 </p>
 </div>
 </div>
-<div id="outline-container-org7ca5bda" class="outline-2">
-<h2 id="org7ca5bda">実行したいのに</h2>
-<div class="outline-text-2" id="text-org7ca5bda">
+<div id="outline-container-org671778b" class="outline-2">
+<h2 id="org671778b">実行したいのに</h2>
+<div class="outline-text-2" id="text-org671778b">
 <p>
 起動スクリプトに Java 17 では使えないオプションが含まれていたので、
 </p>
 <div class="org-src-container">
-<pre class="src src-zsh">sed -i 's/ -XX:MaxPermSize=1024m//' ~/qualimap_v2.3/qualimap
-</pre>
+<pre class="src src-zsh"><code>sed -i 's/ -XX:MaxPermSize=1024m//' ~/qualimap_v2.3/qualimap
+</code></pre>
 </div>
 <p>
 して消した。
@@ -74,8 +71,8 @@ sudo apt install r-base-core libxml2-dev libcurl4-openssl-dev
 実行権限を贈呈してやる：
 </p>
 <div class="org-src-container">
-<pre class="src src-zsh">chmod +x ~/qualimap_v2.3/qualimap
-</pre>
+<pre class="src src-zsh"><code>chmod +x ~/qualimap_v2.3/qualimap
+</code></pre>
 </div>
 
 <p>
@@ -84,15 +81,15 @@ sudo apt install r-base-core libxml2-dev libcurl4-openssl-dev
 </p>
 </div>
 </div>
-<div id="outline-container-orge36a771" class="outline-2">
-<h2 id="orge36a771">BAM の QC やる</h2>
-<div class="outline-text-2" id="text-orge36a771">
+<div id="outline-container-orgd6a6a83" class="outline-2">
+<h2 id="orgd6a6a83">BAM の QC やる</h2>
+<div class="outline-text-2" id="text-orgd6a6a83">
 <p>
 BAM の QC やるには
 </p>
 <div class="org-src-container">
-<pre class="src src-zsh">~/qualimap_v2.3/qualimap bamqc -bam "hoge" -outdir "fuga"
-</pre>
+<pre class="src src-zsh"><code>~/qualimap_v2.3/qualimap bamqc -bam "hoge" -outdir "fuga"
+</code></pre>
 </div>
 <p>
 を実行する。

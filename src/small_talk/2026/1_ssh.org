@@ -1,0 +1,53 @@
+#+HTML_HEAD: <meta name="viewport" content="width=device-width, initial-scale=1">
+#+HTML_HEAD: <style>body { margin: 40px auto; padding: 0 24px; }</style>
+#+OPTIONS: toc:nil num:nil author:nil creator:nil date:nil html-postamble:nil
+#+TITLE: SSH のメモ
+
+[[file:../../index.org][Home]] / [[file:../small_talk.org][Small Talk]] /
+
+スーパーサイエンスハイスクールのことだと思って、ここにやって来ちゃった人いたらすみません。
+
+fastq-screen が mac で使えなかったので、コマンドは wsl2 にインストールして mac 側から ssh 接続で実行して、しかもそれは mac 側に保存したファイルに対してということをする。
+
+頭悪すぎワロスorz
+
+* sshd の設定
+
+Windows PowerShell （管理者）で
+#+begin_src powershell
+  Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+#+end_src
+してインストールだ！
+起動するには
+#+begin_src powershell
+  Start-Service sshd
+#+end_src
+をパソコン電源入れるたびに打ち込まないといけないと思っていたのだけど、なぜかそんなことない。
+言われたらこれやればいいか。
+
+* あとは mac から優雅に
+
+mac のターミナルから
+#+begin_src zsh
+  ssh username@IP
+#+end_src
+でとりあえず一旦 Windows に入室して
+#+begin_src powershell
+  wsl
+#+end_src
+で Ubuntu に潜入する。
+直で Ubuntu に行くのは試したけどむずかった。
+
+mac にあるファイルを編集したいので、
+#+begin_src zsh
+  sudo apt install sshfs
+  mkdir -p ~/mac_files
+  sshfs username@hostname:/Users/username ~/mac_files
+#+end_src
+する。
+~username~ は ~whoami~ コマンドで、 ~hostname~ は ~hostname~ コマンドで調べろバカ。
+
+テキストの編集は今の所は凝ったやり方はしないで、 ~emacs -nw~ してる。
+vim ユーザーの方います？？
+いやまさかね。
+λかわいいよλ

@@ -1,0 +1,30 @@
+#+HTML_HEAD: <meta name="viewport" content="width=device-width, initial-scale=1">
+#+HTML_HEAD: <style>body { margin: 40px auto; padding: 0 24px; }</style>
+#+OPTIONS: toc:nil num:nil author:nil creator:nil date:nil html-postamble:nil
+
+#+TITLE: Hi, I'm makina SAGAWA.
+#+SUBTITLE: Welcome to my web site!
+
+[[file:image/myface.jpeg]]
+
+* ◆ Content
+
+[[file:small_talk/small_talk.org][Small Talk]] / [[file:cv/cv.org][CV（ガチ）]]
+
+* ◆ About
+
+** - Who are you?
+
+I am makina SAGAWA, one of /Homo sapiens/ living in Tokyo.
+
+** - Interests
+
+- Mr.Children
+- Radiohead
+- Photography
+- TV doramas (watching, reading, writing)
+
+* ◆ Links
+
+[[Https://x.com/hoge_taiyo][Twitter]] / [[https://www.instagram.com/taiyo_takashima/][Instagram]] / [[https://note.com/sodesudesu][note]] / [[https://www.flickr.com/photos/202000757@N05/][Flickr]] / [[https://youtube.com/@sodesudesu?si=vBJPgbHhtfkAW996][YouTube]] / [[https://booklog.jp/users/sodesudesu][Booklog]]
+
