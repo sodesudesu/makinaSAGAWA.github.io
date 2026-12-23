@@ -1,0 +1,10 @@
+#+SETUPFILE: ../setup.org
+#+TITLE: 本・映画・ドラマ感想
+
+[[file:../index.org][Home]] /
+
+[[https://www.tohoho-web.com/ot/movie.html][とほほ WWW の映画ドラマの感想をいうやつ]] を読んでいたら真似したくなってきた。
+
+[2026-12-23 Wed 19:26]
+[[file:2026/0_oomameda.org][大豆田とわ子と三人の元夫]]
+

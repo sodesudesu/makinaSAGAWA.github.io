@@ -9,7 +9,7 @@
 
 * ◆ Content
 
-[[file:small_talk/small_talk.org][Small Talk]] / [[file:cv/cv.org][CV（ガチ）]]
+[[file:small_talk/small_talk.org][Small Talk]] / [[file:cv/cv.org][CV（ガチ）]] / [[file:book_movie_drama/book_movie_drama.org][本・映画・ドラマ感想]]
 
 * ◆ About
 
